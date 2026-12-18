@@ -186,4 +186,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Overcooked! 2 · Updated 2026-12-17 · Shared under the MIT License*
+*Overcooked! 2 · Updated 2026-12-18 · Shared under the MIT License*
